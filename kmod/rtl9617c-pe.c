@@ -13,6 +13,7 @@
 #include <linux/dma-mapping.h>
 #include <linux/etherdevice.h>
 #include <linux/firmware.h>
+#include <linux/hex.h>
 #include <linux/hrtimer.h>
 #include <linux/if_ether.h>
 #include <linux/inet.h>
